@@ -845,43 +845,27 @@
 
             <!-- Right Side -->
 
-            <div class="contact-form">
+           <div class="contact-form"> 
+    <!-- Form ka action aur method set kar diya hai -->
+    <form id="contactForm" action="https://web3forms.com" method="POST"> 
+        
+        <!-- IMPORTANT: Yahan apni asal Access Key lagayein -->
+        <input type="hidden" name="access_key" value="YOUR_ACTUAL_ACCESS_KEY_HERE">
 
-                <form id="contactForm">
+        <!-- Input Fields (Saare id ke sath ab 'name' aur 'required' bhi hain) -->
+        <input type="text" id="name" name="name" placeholder="Your Name" required> 
+        
+        <input type="email" id="email" name="email" placeholder="Your Email" required> 
+        
+        <input type="text" id="subject" name="subject" placeholder="Subject" required> 
+        
+        <textarea id="message" name="message" placeholder="Write Your Message" required></textarea> 
+        
+        <!-- Submit Button -->
+        <button type="submit"> Send Message </button> 
+    </form> 
+</div>
 
-                    <input type="text"
-                    id="name"
-                    placeholder="Your Name">
-
-                    <input type="email"
-                    id="email"
-                    placeholder="Your Email">
-
-                    <input type="text"
-                    id="subject"
-                    placeholder="Subject">
-
-                    <textarea
-                    id="message"
-                    placeholder="Write Your Message"></textarea>
-
-                    <button type="submit">
-
-                        Send Message
-
-                    </button>
-
-                </form>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-<!--==================== CONTACT END ====================-->
 
 <!--==================== PRICING SECTION END ====================-->
 </main>
